@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karanveer Immigration - IELTS, PTE, Study Visa & Immigration Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#dc2626',
+                        secondary: '#000000',
+                        accent: '#991b1b'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50 backdrop-blur-custom">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <i class="fas fa-globe text-primary text-3xl mr-3"></i>
+                    <h1 class="text-2xl font-bold text-primary">Karanveer Immigration</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-primary">Home</a>
+                <a href="#services" class="block py-2 text-gray-700 hover:text-primary">Services</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-primary">About</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 bg-gradient-to-r from-primary to-black text-white">
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 text-shadow-lg">
+                    Your Gateway to <span class="gradient-text">Global Opportunities</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100">
+                    Expert guidance for IELTS, PTE, Study Visas, and Immigration applications
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-secondary hover:bg-gray-800 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors btn-hover pulse-glow">
+                        Get Started Today
+                    </button>
+                    <button class="border-2 border-white hover:bg-white hover:text-primary text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors btn-hover">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600">Comprehensive solutions for your international journey</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <!-- IELTS -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-primary service-card">
+                    <div class="text-center">
+                        <i class="fas fa-language text-4xl text-primary mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">IELTS Preparation</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive training for Academic and General Training modules</p>
+                        <a href="ielts-preparation.html" class="inline-block bg-primary hover:bg-red-700 text-white px-6 py-2 rounded-lg transition-colors btn-hover">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PTE -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-secondary service-card">
+                    <div class="text-center">
+                        <i class="fas fa-laptop text-4xl text-secondary mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">PTE Academic</h3>
+                        <p class="text-gray-600 mb-4">Computer-based English proficiency test preparation</p>
+                        <a href="pte-preparation.html" class="inline-block bg-secondary hover:bg-gray-800 text-white px-6 py-2 rounded-lg transition-colors btn-hover">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Study Visa -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-accent service-card">
+                    <div class="text-center">
+                        <i class="fas fa-graduation-cap text-4xl text-accent mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Study Visa</h3>
+                        <p class="text-gray-600 mb-4">Complete assistance for student visa applications</p>
+                        <a href="study-visa.html" class="inline-block bg-accent hover:bg-red-800 text-white px-6 py-2 rounded-lg transition-colors btn-hover">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Immigration -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-primary service-card">
+                    <div class="text-center">
+                        <i class="fas fa-passport text-4xl text-primary mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Immigration</h3>
+                        <p class="text-gray-600 mb-4">Expert guidance for permanent residency and citizenship</p>
+                        <a href="immigration.html" class="inline-block bg-primary hover:bg-red-700 text-white px-6 py-2 rounded-lg transition-colors btn-hover">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About VisaAbroad</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        We are a leading consultancy specializing in international education and immigration services. 
+                        With years of experience and a team of certified experts, we help thousands of students and 
+                        professionals achieve their dreams of studying and working abroad.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">Certified IELTS and PTE trainers</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">Licensed immigration consultants</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">High success rate in visa approvals</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">24/7 customer support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Why Choose Us?</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-2 rounded-full mr-4 mt-1">
+                                <i class="fas fa-star text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Expert Team</h4>
+                                <p class="text-gray-600 text-sm">Certified professionals with years of experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-secondary text-white p-2 rounded-full mr-4 mt-1">
+                                <i class="fas fa-clock text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Fast Processing</h4>
+                                <p class="text-gray-600 text-sm">Quick turnaround times for all applications</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-accent text-white p-2 rounded-full mr-4 mt-1">
+                                <i class="fas fa-shield-alt text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Secure & Confidential</h4>
+                                <p class="text-gray-600 text-sm">Your information is safe with us</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Contact Us</h2>
+                <p class="text-xl text-gray-600">Get in touch for a free consultation</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Get In Touch</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="bg-primary text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Address</h4>
+                                <p class="text-gray-600">9G4R+HH7, Barnala, Punjab 148101</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-secondary text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">082888 05147</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-accent text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Email</h4>
+                                <p class="text-gray-600">ss032317@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent form-input">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent form-input">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent form-input"
+                                   placeholder="+91 1234567890">
+                        </div>
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Service Required</label>
+                            <select id="service" name="service" required 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent form-input">
+                                <option value="">Select a service</option>
+                                <option value="ielts">IELTS Preparation</option>
+                                <option value="pte">PTE Academic</option>
+                                <option value="study-visa">Study Visa</option>
+                                <option value="immigration">Immigration</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" required 
+                                      class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent form-input"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="w-full bg-primary hover:bg-red-700 text-white py-3 px-6 rounded-lg font-semibold transition-colors btn-hover">
+                            <span class="flex items-center justify-center">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </span>
+                        </button>
+                        
+                     
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-globe text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-bold">Karanveer Immigration</h3>
+                    </div>
+                    <p class="text-gray-300">Your trusted partner for international education and immigration services.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="ielts-preparation.html" class="hover:text-white transition-colors">IELTS Preparation</a></li>
+                        <li><a href="pte-preparation.html" class="hover:text-white transition-colors">PTE Academic</a></li>
+                        <li><a href="study-visa.html" class="hover:text-white transition-colors">Study Visa</a></li>
+                        <li><a href="immigration.html" class="hover:text-white transition-colors">Immigration</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="sitemap.html" class="hover:text-white transition-colors">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-primary hover:bg-red-700 p-2 rounded-full transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-secondary hover:bg-gray-800 p-2 rounded-full transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-accent hover:bg-red-800 p-2 rounded-full transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-primary hover:bg-red-700 p-2 rounded-full transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Karanveer Immigration. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div id="floating-contact" class="fixed bottom-6 right-6 z-40">
+        <button onclick="toggleContactModal()" 
+                class="bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110">
+            <i class="fas fa-comments text-xl"></i>
+        </button>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-xl max-w-md w-full p-6 relative">
+                <button onclick="toggleContactModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                <h3 class="text-xl font-bold text-gray-800 mb-4">Quick Contact</h3>
+                <form id="modal-contact-form" class="space-y-4">
+                    <div>
+                        <label for="modal-name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                        <input type="text" id="modal-name" name="name" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div>
+                        <label for="modal-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="modal-email" name="email" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div>
+                        <label for="modal-phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                        <input type="tel" id="modal-phone" name="phone" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
+                               placeholder="+91 1234567890">
+                    </div>
+                    <div>
+                        <label for="modal-service" class="block text-sm font-medium text-gray-700 mb-1">Service</label>
+                        <select id="modal-service" name="service" required 
+                                class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            <option value="">Select service</option>
+                            <option value="ielts">IELTS Preparation</option>
+                            <option value="pte">PTE Academic</option>
+                            <option value="study-visa">Study Visa</option>
+                            <option value="immigration">Immigration</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="modal-message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="modal-message" name="message" rows="3" required 
+                                  class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-primary hover:bg-red-700 text-white py-2 px-4 rounded-lg font-semibold transition-colors">
+                        Send Message
+                    </button>
+                </form>
+                
+                <!-- Data submission notice for modal -->
+                <div class="mt-3 p-3 bg-blue-50 border border-blue-200 rounded-lg">
+                    <div class="flex items-start">
+                        <i class="fas fa-info-circle text-blue-500 mt-1 mr-2"></i>
+                        <div class="text-xs text-blue-700">
+                            <p class="font-medium mb-1">Data will be sent to:</p>
+                            <p class="mb-1"><i class="fab fa-whatsapp text-green-500 mr-1"></i>+91 8558020718</p>
+                            <p><i class="fas fa-envelope text-blue-500 mr-1"></i>ss032317@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

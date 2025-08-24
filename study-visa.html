@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Visa Services - Karanveer Immigration | Complete Application Assistance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#dc2626',
+                        secondary: '#000000',
+                        accent: '#991b1b'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50 backdrop-blur-custom">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <i class="fas fa-globe text-primary text-3xl mr-3"></i>
+                    <h1 class="text-2xl font-bold text-primary">Karanveer Immigration</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="index.html#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="index.html#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-primary">Home</a>
+                <a href="index.html#services" class="block py-2 text-gray-700 hover:text-primary">Services</a>
+                <a href="index.html#about" class="block py-2 text-gray-700 hover:text-primary">About</a>
+                <a href="index.html#contact" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb Navigation -->
+    <section class="pt-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <nav class="flex" aria-label="Breadcrumb">
+                <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                    <li class="inline-flex items-center">
+                        <a href="index.html" class="inline-flex items-center text-sm font-medium text-gray-700 hover:text-primary">
+                            <i class="fas fa-home mr-2"></i>
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <div class="flex items-center">
+                            <i class="fas fa-chevron-right text-gray-400 mx-2"></i>
+                            <a href="index.html#services" class="text-sm font-medium text-gray-700 hover:text-primary">Services</a>
+                        </div>
+                    </li>
+                    <li aria-current="page">
+                        <div class="flex items-center">
+                            <i class="fas fa-chevron-right text-gray-400 mx-2"></i>
+                            <span class="text-sm font-medium text-primary">Study Visa</span>
+                        </div>
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="pt-0 bg-gradient-to-r from-accent to-black text-white">
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 text-shadow-lg">
+                    Study <span class="gradient-text">Visa</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-red-100">
+                    Your gateway to international education with expert visa application assistance
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-primary hover:bg-red-700 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors btn-hover pulse-glow">
+                        <a href="index.html#contact">Apply Now</a>
+                    </button>
+                    <button onclick="toggleConsultationModal()" class="border-2 border-white hover:bg-white hover:text-accent text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors btn-hover">
+                        Free Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Visa Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Study Visa Services</h2>
+                <p class="text-xl text-gray-600">Comprehensive assistance for your educational journey abroad</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">About Our Service</h3>
+                    <p class="text-lg text-gray-600 mb-6">
+                        We specialize in helping students secure study visas for countries around the world. 
+                        Our experienced consultants guide you through every step of the application process, 
+                        from initial consultation to visa approval and pre-departure guidance.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">100+ countries covered</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">95% success rate</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">End-to-end support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-xl mr-3"></i>
+                            <span class="text-gray-700">24/7 assistance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-4">Our Process</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-accent text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">1</div>
+                            <span class="text-gray-700">Initial consultation & assessment</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-accent text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">2</div>
+                            <span class="text-gray-700">Document preparation & review</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-accent text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">3</div>
+                            <span class="text-gray-700">Application submission</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-accent text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">4</div>
+                            <span class="text-gray-700">Follow-up & approval</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Study Destinations -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Popular Study Destinations</h2>
+                <p class="text-xl text-gray-600">Top countries for international students</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Canada -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-primary service-card">
+                    <div class="text-center">
+                        <i class="fas fa-maple-leaf text-4xl text-primary mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Canada</h3>
+                        <p class="text-gray-600 mb-4">High-quality education & post-study work opportunities</p>
+                        <div class="text-sm text-gray-500 space-y-1">
+                            <p>• Study Permit</p>
+                            <p>• Work while studying</p>
+                            <p>• Post-graduation work permit</p>
+                            <p>• Pathway to PR</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Australia -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-secondary service-card">
+                    <div class="text-center">
+                        <i class="fas fa-koala text-4xl text-secondary mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Australia</h3>
+                        <p class="text-gray-600 mb-4">World-class universities & beautiful lifestyle</p>
+                        <div class="text-sm text-gray-500 space-y-1">
+                            <p>• Student Visa (Subclass 500)</p>
+                            <p>• Part-time work allowed</p>
+                            <p>• Post-study work visa</p>
+                            <p>• Skilled migration pathway</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UK -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-accent service-card">
+                    <div class="text-center">
+                        <i class="fas fa-crown text-4xl text-accent mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">United Kingdom</h3>
+                        <p class="text-gray-600 mb-4">Historic institutions & global recognition</p>
+                        <div class="text-sm text-gray-500 space-y-1">
+                            <p>• Student Visa</p>
+                            <p>• Work during studies</p>
+                            <p>• Graduate visa</p>
+                            <p>• Skilled worker visa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USA -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-primary service-card">
+                    <div class="text-center">
+                        <i class="fas fa-flag-usa text-4xl text-primary mb-4 float-animation"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">United States</h3>
+                        <p class="text-gray-600 mb-4">Top universities & diverse opportunities</p>
+                        <div class="text-sm text-gray-500 space-y-1">
+                            <p>• F-1 Student Visa</p>
+                            <p>• Optional Practical Training</p>
+                            <p>• STEM extension</p>
+                            <p>• H-1B work visa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Study Visa Services</h2>
+                <p class="text-xl text-gray-600">Comprehensive packages designed for success</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Basic Package -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-primary">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Basic Package</h3>
+                        <div class="text-3xl font-bold text-primary mb-2"></div>
+                        <p class="text-gray-600">Essential visa assistance</p>
+                    </div>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Visa consultation</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Document checklist</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Application review</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Email support</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-primary hover:bg-red-700 text-white py-3 px-6 rounded-lg font-semibold transition-colors btn-hover">
+                        <a href="index.html#contact">Choose Package</a>
+                    </button>
+                </div>
+
+                <!-- Standard Package -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-accent transform scale-105">
+                    <div class="text-center mb-6">
+                        <div class="bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold mb-2">Most Popular</div>
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Standard Package</h3>
+                        <div class="text-3xl font-bold text-primary mb-2"></div>
+                        <p class="text-gray-600">Complete visa support</p>
+                    </div>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Everything in Basic</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Document preparation</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Application submission</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Follow-up assistance</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Priority support</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-accent hover:bg-red-800 text-white py-3 px-6 rounded-lg font-semibold transition-colors btn-hover">
+                        <a href="index.html#contact">Choose Package</a>
+                    </button>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-secondary">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Premium Package</h3>
+                        <div class="text-3xl font-bold text-primary mb-2"></div>
+                        <p class="text-gray-600">Full-service support</p>
+                    </div>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Everything in Standard</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Personal consultant</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Interview preparation</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Pre-departure guidance</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">24/7 support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-accent mr-3"></i>
+                            <span class="text-gray-700">Guaranteed approval</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-secondary hover:bg-gray-800 text-white py-3 px-6 rounded-lg font-semibold transition-colors btn-hover">
+                      <a href="index.html#contact">Choose Package</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose VisaAbroad?</h2>
+                <p class="text-xl text-gray-600">Proven expertise in study visa applications</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-accent text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">High Success Rate</h3>
+                    <p class="text-gray-600">95% visa approval rate across all countries</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Expert Consultants</h3>
+                    <p class="text-gray-600">Licensed consultants with 10+ years experience</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-secondary text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-clock text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Fast Processing</h3>
+                    <p class="text-gray-600">Quick turnaround times for all applications</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-accent text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Secure & Confidential</h3>
+                    <p class="text-gray-600">Your information is completely safe with us</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-globe text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Global Network</h3>
+                    <p class="text-gray-600">Partners in 50+ countries worldwide</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-secondary text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-headset text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">24/7 Support</h3>
+                    <p class="text-gray-600">Round-the-clock assistance for urgent queries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Student Success Stories</h2>
+                <p class="text-xl text-gray-600">Real students who achieved their dreams with us</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-bold text-lg mr-3">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Aisha Khan</h4>
+                            <p class="text-sm text-gray-600">Canada - Computer Science</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"VisaAbroad made my Canadian study visa process so smooth. Got approved in just 3 weeks!"</p>
+                    <div class="flex items-center">
+                        <span class="text-sm text-gray-500 mr-2">Visa:</span>
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-semibold">Approved</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-bold text-lg mr-3">
+                            D
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">David Chen</h4>
+                            <p class="text-sm text-gray-600">Australia - Business</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Excellent service! The team guided me through every step and I'm now studying in Sydney!"</p>
+                    <div class="flex items-center">
+                        <span class="text-sm text-gray-500 mr-2">Visa:</span>
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-semibold">Approved</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-bold text-lg mr-3">
+                            S
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-600">UK - Medicine</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Dream come true! Studying medicine in the UK thanks to VisaAbroad's expert guidance."</p>
+                    <div class="flex items-center">
+                        <span class="text-sm text-gray-500 mr-2">Visa:</span>
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-semibold">Approved</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-accent to-black text-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Start Your International Education Journey?</h2>
+            <p class="text-xl mb-8 text-red-100">Let us help you secure your study visa and achieve your academic dreams</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="toggleApplicationModal()" class="bg-primary hover:bg-red-700 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors btn-hover">
+                    Start Your Application
+                </button>
+                <button  class="border-2 border-white hover:bg-white hover:text-accent text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors btn-hover">
+                  <a href="index.html#contact"> Book Free Consultation</a>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-globe text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-bold">Karanveer Immigration</h3>
+                    </div>
+                    <p class="text-gray-300">Your trusted partner for international education and immigration services.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="ielts-preparation.html" class="hover:text-white transition-colors">IELTS Preparation</a></li>
+                        <li><a href="pte-preparation.html" class="hover:text-white transition-colors">PTE Academic</a></li>
+                        <li><a href="study-visa.html" class="hover:text-white transition-colors">Study Visa</a></li>
+                        <li><a href="immigration.html" class="hover:text-white transition-colors">Immigration</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="index.html#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="index.html#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="index.html#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-primary hover:bg-red-700 p-2 rounded-full transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-secondary hover:bg-gray-800 p-2 rounded-full transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-accent hover:bg-red-800 p-2 rounded-full transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-primary hover:bg-red-700 p-2 rounded-full transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Karanveer Immigration. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div id="floating-contact" class="fixed bottom-6 right-6 z-40">
+        <button onclick="toggleContactModal()" 
+                class="bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110">
+            <i class="fas fa-comments text-xl"></i>
+        </button>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-xl max-w-md w-full p-6 relative">
+                <button onclick="toggleContactModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                <h3 class="text-xl font-bold text-gray-800 mb-4">Quick Contact</h3>
+                <form id="modal-contact-form" class="space-y-4">
+                    <div>
+                        <label for="modal-name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                        <input type="text" id="modal-name" name="name" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div>
+                        <label for="modal-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="modal-email" name="email" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div>
+                        <label for="modal-service" class="block text-sm font-medium text-gray-700 mb-1">Service</label>
+                        <select id="modal-service" name="service" required 
+                                class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            <option value="">Select service</option>
+                            <option value="ielts">IELTS Preparation</option>
+                            <option value="pte">PTE Academic</option>
+                            <option value="study-visa">Study Visa</option>
+                            <option value="immigration">Immigration</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="modal-message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="modal-message" name="message" rows="3" required 
+                                  class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-primary hover:bg-red-700 text-white py-2 px-4 rounded-lg font-semibold transition-colors">
+                        Send Message
+                    </button>
+                </form>
+                
+                <!-- Data submission notice for modal -->
+                <div class="mt-3 p-3 bg-blue-50 border border-blue-200 rounded-lg">
+                    <div class="flex items-start">
+                        <i class="fas fa-info-circle text-blue-500 mt-1 mr-2"></i>
+                        <div class="text-xs text-blue-700">
+                            <p class="font-medium mb-1">Data will be sent to:</p>
+                            <p class="mb-1"><i class="fab fa-whatsapp text-green-500 mr-1"></i>+91 8558020718</p>
+                            <p><i class="fas fa-envelope text-blue-500 mr-1"></i>ss032317@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Study Visa Consultation Modal -->
+    <div id="consultation-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-xl max-w-2xl w-full p-6 relative">
+                <button onclick="toggleConsultationModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Free Study Visa Consultation</h3>
+                <p class="text-gray-600 text-center mb-6">Get expert advice on your study visa application. Fill out the form below and our specialists will contact you within 24 hours.</p>
+                
+                <form id="consultation-form" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="consultation-name" class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                            <input type="text" id="consultation-name" name="name" required 
+                                   class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="consultation-email" class="block text-sm font-medium text-gray-700 mb-1">Email Address *</label>
+                            <input type="email" id="consultation-email" name="email" required 
+                                   class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="consultation-phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+                            <input type="tel" id="consultation-phone" name="phone" required 
+                                   class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="consultation-country" class="block text-sm font-medium text-gray-700 mb-1">Preferred Study Country *</label>
+                            <select id="consultation-country" name="country" required 
+                                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="">Select country</option>
+                                <option value="canada">Canada</option>
+                                <option value="australia">Australia</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="usa">United States</option>
+                                <option value="germany">Germany</option>
+                                <option value="ireland">Ireland</option>
+                                <option value="new-zealand">New Zealand</option>
+                                <option value="singapore">Singapore</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="consultation-course" class="block text-sm font-medium text-gray-700 mb-1">Intended Course Level *</label>
+                            <select id="consultation-course" name="course" required 
+                                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="">Select course level</option>
+                                <option value="diploma">Diploma</option>
+                                <option value="bachelors">Bachelor's Degree</option>
+                                <option value="masters">Master's Degree</option>
+                                <option value="phd">PhD/Doctorate</option>
+                                <option value="certificate">Certificate Course</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="consultation-intake" class="block text-sm font-medium text-gray-700 mb-1">Preferred Intake *</label>
+                            <select id="consultation-intake" name="intake" required 
+                                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="">Select intake</option>
+                                <option value="fall-2024">Fall 2024</option>
+                                <option value="spring-2025">Spring 2025</option>
+                                <option value="fall-2025">Fall 2025</option>
+                                <option value="spring-2026">Spring 2026</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="consultation-budget" class="block text-sm font-medium text-gray-700 mb-1">Budget Range (Annual) *</label>
+                        <select id="consultation-budget" name="budget" required 
+                                class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            <option value="">Select budget range</option>
+                            <option value="under-15k">Under ₹15,000</option>
+                            <option value="15k-25k">$15,000 - ₹25,000</option>
+                            <option value="25k-35k">$25,000 - ₹35,000</option>
+                            <option value="35k-50k">$35,000 - ₹50,000</option>
+                            <option value="above-50k">Above ₹50,000</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="consultation-message" class="block text-sm font-medium text-gray-700 mb-1">Additional Information</label>
+                        <textarea id="consultation-message" name="message" rows="4" 
+                                  placeholder="Tell us about your academic background, work experience, or any specific questions you have..."
+                                  class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                    </div>
+                    
+                    <div class="flex items-center">
+                        <input type="checkbox" id="consultation-newsletter" name="newsletter" class="mr-2">
+                        <label for="consultation-newsletter" class="text-sm text-gray-600">Subscribe to our newsletter for updates on study opportunities</label>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full bg-primary hover:bg-red-700 text-white py-3 px-6 rounded-lg text-lg font-semibold transition-colors">
+                        <i class="fas fa-paper-plane mr-2"></i><a href="tel:+8558020718">Submit Consultation Request</a>
+                    </button>
+                </form>
+                
+                <!-- Data submission notice for consultation modal -->
+              
+            </div>
+        </div>
+    </div>
+
+    <!-- Study Visa Application Modal -->
+    <div id="application-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-xl max-w-4xl w-full p-6 relative max-h-screen overflow-y-auto">
+                <button onclick="toggleApplicationModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Study Visa Application Form</h3>
+                <p class="text-gray-600 text-center mb-6">Complete your study visa application. Our team will process your application and guide you through every step.</p>
+                
+                <form id="application-form" class="space-y-6">
+                    <!-- Personal Information Section -->
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-user text-primary mr-2"></i>Personal Information
+                        </h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="app-first-name" class="block text-sm font-medium text-gray-700 mb-1">First Name *</label>
+                                <input type="text" id="app-first-name" name="firstName" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-last-name" class="block text-sm font-medium text-gray-700 mb-1">Last Name *</label>
+                                <input type="text" id="app-last-name" name="lastName" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-email" class="block text-sm font-medium text-gray-700 mb-1">Email Address *</label>
+                                <input type="email" id="app-email" name="email" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+                                <input type="tel" id="app-phone" name="phone" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-dob" class="block text-sm font-medium text-gray-700 mb-1">Date of Birth *</label>
+                                <input type="date" id="app-dob" name="dateOfBirth" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-nationality" class="block text-sm font-medium text-gray-700 mb-1">Nationality *</label>
+                                <input type="text" id="app-nationality" name="nationality" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academic Information Section -->
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-graduation-cap text-primary mr-2"></i>Academic Information
+                        </h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="app-country" class="block text-sm font-medium text-gray-700 mb-1">Study Country *</label>
+                                <select id="app-country" name="studyCountry" required 
+                                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select country</option>
+                                    <option value="canada">Canada</option>
+                                    <option value="australia">Australia</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="usa">United States</option>
+                                    <option value="germany">Germany</option>
+                                    <option value="ireland">Ireland</option>
+                                    <option value="new-zealand">New Zealand</option>
+                                    <option value="singapore">Singapore</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="app-university" class="block text-sm font-medium text-gray-700 mb-1">University/Institution *</label>
+                                <input type="text" id="app-university" name="university" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-course" class="block text-sm font-medium text-gray-700 mb-1">Course/Program *</label>
+                                <input type="text" id="app-course" name="course" required 
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-level" class="block text-sm font-medium text-gray-700 mb-1">Course Level *</label>
+                                <select id="app-level" name="courseLevel" required 
+                                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select level</option>
+                                    <option value="diploma">Diploma</option>
+                                    <option value="bachelors">Bachelor's Degree</option>
+                                    <option value="masters">Master's Degree</option>
+                                    <option value="phd">PhD/Doctorate</option>
+                                    <option value="certificate">Certificate Course</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="app-intake" class="block text-sm font-medium text-gray-700 mb-1">Intake *</label>
+                                <select id="app-intake" name="intake" required 
+                                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select intake</option>
+                                    <option value="fall-2024">Fall 2024</option>
+                                    <option value="spring-2025">Spring 2025</option>
+                                    <option value="fall-2025">Fall 2025</option>
+                                    <option value="spring-2026">Spring 2026</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="app-duration" class="block text-sm font-medium text-gray-700 mb-1">Course Duration *</label>
+                                <select id="app-duration" name="duration" required 
+                                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select duration</option>
+                                    <option value="6-months">6 Months</option>
+                                    <option value="1-year">1 Year</option>
+                                    <option value="2-years">2 Years</option>
+                                    <option value="3-years">3 Years</option>
+                                    <option value="4-years">4 Years</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Financial Information Section -->
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-dollar-sign text-primary mr-2"></i>Financial Information
+                        </h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="app-tuition" class="block text-sm font-medium text-gray-700 mb-1">Annual Tuition Fee *</label>
+                                <input type="number" id="app-tuition" name="tuitionFee" required 
+                                       placeholder="Enter amount in USD" min="0"
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-living" class="block text-sm font-medium text-gray-700 mb-1">Living Expenses (Annual) *</label>
+                                <input type="number" id="app-living" name="livingExpenses" required 
+                                       placeholder="Enter amount in USD" min="0"
+                                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="app-funding" class="block text-sm font-medium text-gray-700 mb-1">Funding Source *</label>
+                                <select id="app-funding" name="fundingSource" required 
+                                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select funding source</option>
+                                    <option value="personal">Personal/Family Funds</option>
+                                    <option value="scholarship">Scholarship</option>
+                                    <option value="loan">Student Loan</option>
+                                    <option value="sponsor">Sponsor</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="app-bank" class="block text-sm font-medium text-gray-700 mb-1">Bank Statement Available *</label>
+                                <select id="app-bank" name="bankStatement" required 
+                                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select option</option>
+                                    <option value="yes">Yes</option>
+                                    <option value="no">No</option>
+                                    <option value="pending">Pending</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Information Section -->
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-info-circle text-primary mr-2"></i>Additional Information
+                        </h4>
+                        <div class="space-y-4">
+                            <div>
+                                <label for="app-previous-visa" class="block text-sm font-medium text-gray-700 mb-1">Previous Visa Applications</label>
+                                <textarea id="app-previous-visa" name="previousVisa" rows="3" 
+                                          placeholder="Have you applied for any visas before? If yes, please provide details..."
+                                          class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                            </div>
+                            <div>
+                                <label for="app-questions" class="block text-sm font-medium text-gray-700 mb-1">Questions or Special Requirements</label>
+                                <textarea id="app-questions" name="questions" rows="3" 
+                                          placeholder="Any specific questions or special requirements for your application..."
+                                          class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Terms and Submit -->
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="app-terms" name="terms" required class="mr-2">
+                            <label for="app-terms" class="text-sm text-gray-600">I agree to the terms and conditions and consent to Karanveer Immigration processing my application *</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="app-newsletter" name="newsletter" class="mr-2">
+                            <label for="app-newsletter" class="text-sm text-gray-600">Subscribe to our newsletter for application updates and visa news</label>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-primary hover:bg-red-700 text-white py-3 px-6 rounded-lg text-lg font-semibold transition-colors">
+                            <i class="fas fa-paper-plane mr-2"></i>Submit Application
+                        </button>
+                    </div>
+                </form>
+                
+                <!-- Data submission notice for application modal -->
+             
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
